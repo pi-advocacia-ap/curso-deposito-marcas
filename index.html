@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Registro de Marca no INPI</title>
+<meta name="claude:search" content="Site de curso on-line introdutório Registro de Marca no INPI: Primeiros Passos, com cinco módulos em texto com diagramas, apostila em PDF, avaliação de oito questões e certificado. Visual azul-marinho e dourado, de ambiente virtual de aprendizagem.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--navy:#13284a;--deep:#0c1a33;--gold:#b8923a;--gold2:#d9b45a;--bg:light-dark(#ffffff,#0b1527);--soft:light-dark(#f3f1ea,#122038);--ink:light-dark(#14213a,#e9edf5);--mute:light-dark(#55607a,#a9b3c7);--line:light-dark(#dcd8cc,#26375a);--ok:light-dark(#1f7a4d,#5fd39a);--bad:light-dark(#b3261e,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.08;margin:0}
+a{color:inherit}
+img{max-width:100%;display:block}
+button,.btn{font:600 15px/1 Inter,system-ui,sans-serif;min-height:44px;padding:0 20px;border-radius:8px;border:1px solid transparent;cursor:pointer;display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.btn-gold{background:var(--gold2);color:#1a1405}.btn-gold:hover{background:#e6c370}
+.btn-line{background:transparent;color:inherit;border-color:currentColor}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(16px,4vw)}
+.band{padding-block:clamp(32px,5vw,72px)}
+.muted{color:var(--mute)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:var(--deep);color:#fff;border-bottom:1px solid #22385f}
+.top .wrap{display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;letter-spacing:.2px;margin-right:auto}
+.brand svg{flex:none}
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{padding:10px 12px;border-radius:6px;text-decoration:none;font-weight:500;color:#cfd8ea}
+.nav a[aria-current=page]{color:#fff;background:#1d3460}
+.prog{display:flex;align-items:center;gap:8px;font-size:13px;color:#cfd8ea}
+.prog i{display:block;width:88px;height:6px;border-radius:3px;background:#24385c;overflow:hidden}
+.prog b{display:block;height:100%;background:var(--gold2);width:0}
+@media(max-width:720px){.nav a{padding:8px 9px;font-size:14px}.prog{width:100%;padding-bottom:10px}.prog i{flex:1}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13" fill="none" stroke="#d9b45a" stroke-width="2"/><text x="15" y="20" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="700" fill="#d9b45a">®</text></svg>
+      <span>Registro de Marca</span>
+    </a>
+    <nav class="nav" aria-label="Seções do curso">
+      <a href="#inicio" data-nav="inicio">Início</a>
+      <a href="#modulos" data-nav="modulos">Módulos</a>
+      <a href="#apostila" data-nav="apostila">Apostila</a>
+      <a href="#avaliacao" data-nav="avaliacao">Avaliação</a>
+      <a href="#certificado" data-nav="certificado">Certificado</a>
+    </nav>
+    <div class="prog" aria-live="polite"><i><b id="progBar"></b></i><span id="progTxt">0 de 5 módulos</span></div>
+  </div>
+</header>
+
+<main id="app">
+
+<!-- ======================= INÍCIO ======================= -->
+<section id="v-inicio" data-view="inicio">
+<style>
+.hero{background:var(--deep);color:#fff}
+.hero h1{font-size:clamp(34px,4.6vw,52px);color:#fff;max-width:16em}
+.hero p.lead{font-size:17px;color:#cfd8ea;max-width:44em;margin:18px 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.cta .btn-line{color:#fff}
+.hero .note{font-size:14px;color:#a9b7d3;margin:22px 0 0;max-width:52em}
+.mods h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin-top:26px}
+.card{display:flex;flex-direction:column;gap:8px;border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:12px;padding:18px;background:var(--bg);text-decoration:none;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(10,20,40,.14)}
+.card .n{font-size:13px;font-weight:600;color:var(--gold)}
+.card h3{font-size:21px}
+.card p{margin:0;font-size:14.5px;color:var(--mute)}
+.card .st{margin-top:auto;padding-top:8px;font-size:13px;font-weight:600}
+.card .done{color:var(--ok)}
+.apo{background:var(--soft);scroll-margin-top:72px}
+.apo .wrap{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:center}
+.apo img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:6px;box-shadow:0 10px 24px rgba(10,20,40,.12)}
+.apo h2{font-size:clamp(26px,3vw,34px);margin-bottom:10px}
+.apo p{margin:0 0 18px}
+@media(max-width:700px){.apo .wrap{grid-template-columns:minmax(0,1fr)}.apo img{max-width:170px}.apo{scroll-margin-top:140px}}
+</style>
+<div class="hero band"><div class="wrap">
+  <h1>Registro de Marca no INPI: Primeiros Passos</h1>
+  <p class="lead">Curso curto para a advocacia sobre como depositar a marca do cliente no INPI com segurança: o que pode ser marca, busca prévia, classe e especificação, depósito pelo e-Marcas ou pelo formulário inteligente e acompanhamento até a concessão.</p>
+  <div class="cta">
+    <a class="btn btn-gold" id="ctaStart" href="#modulo-1">Começar pelo Módulo 1</a>
+    <a class="btn btn-line" href="material/apostila-registro-de-marca.pdf" data-apostila target="_blank" rel="noopener">Baixar a apostila (PDF)</a>
+  </div>
+  <p class="note">Estude os 5 módulos, marque cada um como concluído, faça a avaliação final e gere o certificado.</p>
+</div></div>
+<section class="mods band" id="modulos" aria-labelledby="modsT"><div class="wrap">
+  <h2 id="modsT">Cinco módulos, do planejamento à concessão</h2>
+  <div class="grid" id="modGrid"></div>
+</div></section>
+<section class="apo band" id="apostila" aria-labelledby="apoT"><div class="wrap">
+  <a href="material/apostila-registro-de-marca.pdf" data-apostila target="_blank" rel="noopener" aria-label="Abrir a apostila em PDF"><img src="material/apostila-capa.jpg" alt="Capa da apostila do curso" loading="lazy" width="497" height="702"></a>
+  <div>
+    <h2 id="apoT">Apostila do curso</h2>
+    <p class="muted">O conteúdo dos cinco módulos em PDF, para estudar ou consultar na rotina do escritório.</p>
+    <a class="btn btn-gold" href="material/apostila-registro-de-marca.pdf" data-apostila target="_blank" rel="noopener">Baixar a apostila (PDF)</a>
+  </div>
+</div></section>
+</section>
+
+<!-- ======================= MÓDULO ======================= -->
+<section id="v-modulo" data-view="modulo" hidden>
+<style>
+.mhead{background:var(--deep);color:#fff;padding-block:28px 24px}
+.mhead .n{color:var(--gold2);font-weight:600;font-size:14px}
+.mhead h1{font-size:clamp(28px,3.6vw,44px);margin:6px 0 10px;color:#fff}
+.mhead p{margin:0;color:#cfd8ea;max-width:62em;font-size:15.5px}
+.mhead .mapo{margin-top:12px}.mhead .mapo a{color:var(--gold2);font-weight:600;font-size:15px}
+.mbody .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:clamp(20px,4vw,48px);align-items:start}
+.art{max-width:46em;font-size:16.5px}
+.art h2{font:700 22px/1.3 Inter,sans-serif;color:var(--ink);margin:34px 0 10px}
+.art h2:first-child{margin-top:0}
+.art p{margin:0 0 14px}
+.art ul,.art ol{margin:0 0 16px;padding-left:22px}
+.art li{margin-bottom:6px}
+.art strong{font-weight:650}
+.art figure{margin:24px 0;padding:14px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.art figure img{width:100%;height:auto}
+.art figcaption{font-size:14px;color:#55607a;margin-top:8px}
+.art figcaption b{color:#13284a}
+.art .tw{overflow-x:auto;margin:22px 0}
+.art table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:520px}
+.art caption{text-align:left;font-weight:600;font-size:14.5px;margin-bottom:8px}
+.art th{background:var(--navy);color:#fff;text-align:left;padding:9px 10px;font-weight:600}
+.art td{border-bottom:1px solid var(--line);padding:9px 10px;vertical-align:top}
+.art .src{font-size:13px;color:var(--mute);margin-top:6px}
+.bx{border-left:5px solid;border-radius:0 10px 10px 0;padding:14px 18px;margin:20px 0}
+.bx .lb{font-size:12.5px;font-weight:700;letter-spacing:.06em;margin-bottom:6px}
+.bx p,.bx ul,.bx ol{margin:0 0 6px;font-size:15.5px}
+.bx.atencao{background:color-mix(in srgb,var(--bad) 9%,transparent);border-color:var(--bad)}.bx.atencao .lb{color:var(--bad)}
+.bx.pratica{background:color-mix(in srgb,var(--gold) 13%,transparent);border-color:var(--gold)}.bx.pratica .lb{color:var(--gold)}
+.bx.resumo{background:color-mix(in srgb,#2b5ea7 10%,transparent);border-color:#2b5ea7}.bx.resumo .lb{color:light-dark(#1b365d,#9cc0f0)}
+.bx.objetivo{background:var(--soft);border-color:var(--gold)}.bx.objetivo .lb{color:var(--gold)}
+.side{position:sticky;top:84px;display:flex;flex-direction:column;gap:14px}
+.side .box{border:1px solid var(--line);border-radius:12px;padding:18px}
+.side .box p{margin:0 0 12px;color:var(--mute);font-size:15px}
+.side h2{font:700 18px/1.3 Inter,sans-serif;margin-bottom:10px}
+#doneBtn{background:var(--navy);color:#fff;width:100%;justify-content:center}
+#doneBtn[aria-pressed=true]{background:var(--ok);color:#fff}
+.pager{display:flex;gap:10px;flex-wrap:wrap}
+.pager a{flex:1 1 130px;justify-content:center;border-color:var(--line);color:var(--ink);text-align:center;height:auto;padding:10px 14px;line-height:1.3}
+@media(max-width:900px){.mbody .wrap{grid-template-columns:minmax(0,1fr)}.side{position:static}}
+</style>
+<div class="mhead"><div class="wrap"><div class="n" id="mNum"></div><h1 id="mTitle"></h1><p id="mEmenta"></p><p class="mapo"><a id="mApo" href="#" target="_blank" rel="noopener"></a></p></div></div>
+<div class="mbody band"><div class="wrap">
+  <article class="art" id="art"></article>
+  <aside class="side">
+    <div class="box">
+      <h2>Concluiu o estudo?</h2>
+      <p>Marque o módulo para acompanhar seu progresso. A avaliação final cobre os 5 módulos.</p>
+      <button id="doneBtn" aria-pressed="false">Marcar módulo como concluído</button>
+    </div>
+    <div class="pager" id="pager"></div>
+  </aside>
+</div></div>
+</section>
+
+<!-- ======================= AVALIAÇÃO ======================= -->
+<section id="v-avaliacao" data-view="avaliacao" hidden>
+<style>
+.qhead{background:var(--deep);color:#fff;padding-block:32px 26px}
+.qhead h1{font-size:clamp(30px,3.8vw,46px);color:#fff}
+.qhead p{color:#cfd8ea;margin:10px 0 0;max-width:52em}
+.quiz{max-width:860px;margin:0 auto}
+.q{border:1px solid var(--line);border-radius:12px;padding:20px 20px 14px;margin-bottom:18px}
+.q legend{font-weight:600;padding:0;margin-bottom:12px;line-height:1.45;float:left;width:100%}
+.q legend span{color:var(--gold);margin-right:6px}
+.q fieldset{border:0;margin:0;padding:0}
+.q label{display:flex;gap:12px;align-items:flex-start;padding:10px 12px;border-radius:8px;cursor:pointer;border:1px solid transparent;clear:both}
+.q label:hover{background:var(--soft)}
+.q input{width:20px;height:20px;margin:2px 0 0;flex:none;accent-color:var(--navy)}
+.q label.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 10%,transparent)}
+.q label.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 9%,transparent)}
+.fb{margin:10px 2px 4px;font-size:15px}
+.fb b.ok{color:var(--ok)}.fb b.no{color:var(--bad)}
+.fb a{color:var(--gold);font-weight:600}
+.res{border-radius:12px;padding:22px;margin-bottom:22px;background:var(--soft);display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.res .big{font:700 46px/1 "Playfair Display",Georgia,serif}
+.res p{margin:0}
+.qact{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.qact .btn-line{color:var(--ink)}
+#sendQ{background:var(--navy);color:#fff}
+.miss{color:var(--bad);font-size:14px;margin-top:8px}
+</style>
+<div class="qhead"><div class="wrap"><h1>Avaliação final</h1><p>8 questões sobre casos práticos do depósito. Cada questão vale 1 ponto; a aprovação exige <span class="nmin">6</span> acertos. Você pode refazer a avaliação quantas vezes precisar.</p></div></div>
+<div class="band"><div class="wrap"><div class="quiz">
+  <div class="res" id="res" hidden></div>
+  <form id="qForm" novalidate></form>
+  <div class="qact">
+    <button id="sendQ" type="submit" form="qForm">Corrigir avaliação</button>
+    <button id="redoQ" class="btn-line" type="button" hidden>Refazer</button>
+  </div>
+  <p class="miss" id="miss" hidden></p>
+</div></div></div>
+</section>
+
+<!-- ======================= CERTIFICADO ======================= -->
+<section id="v-certificado" data-view="certificado" hidden>
+<style>
+.chead{background:var(--deep);color:#fff;padding-block:32px 26px}
+.chead h1{font-size:clamp(30px,3.8vw,46px);color:#fff}
+.chead p{color:#cfd8ea;margin:10px 0 0;max-width:52em}
+.cgrid{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:start}
+.req{list-style:none;padding:0;margin:0 0 20px}
+.req li{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.req li::before{content:"";flex:none;width:18px;height:18px;border-radius:50%;border:2px solid var(--mute);margin-top:2px}
+.req li.ok::before{background:var(--ok);border-color:var(--ok);box-shadow:inset 0 0 0 3px var(--bg)}
+.cform label{display:block;font-size:14px;font-weight:600;margin:14px 0 6px}
+.cform input,.cform select{width:100%;font:16px Inter,sans-serif;min-height:44px;padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.row2{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px}
+.cform .hint{font-size:13px;color:var(--mute);margin:6px 0 0}
+.cform .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+#dlCert{background:var(--navy);color:#fff}
+#dlCert:disabled{opacity:.45;cursor:not-allowed}
+#copyCert{color:var(--ink)}
+.msg{font-size:14px;margin-top:10px;min-height:1.4em}
+.paper{background:#e9e6dc;border-radius:12px;padding:clamp(10px,2vw,22px)}
+.sheet{background:#fff;color:#1b2a44;aspect-ratio:297/210;position:relative;container-type:inline-size;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.sheet .in{position:absolute;inset:2.4cqw;border:.5cqw solid #1b365d;padding:1.1cqw}
+.sheet .in2{height:100%;border:.15cqw solid #b8923a;display:flex;flex-direction:column;align-items:center;text-align:center;padding:3cqw 5cqw 2cqw}
+.sheet .k{font-size:1.25cqw;font-weight:700;color:#b8923a;letter-spacing:.06em}
+.sheet .t{font:700 4.4cqw/1.1 Inter,sans-serif;color:#1b365d;margin:.8cqw 0 .6cqw}
+.sheet .s{font-size:1.5cqw;color:#5d6b85}
+.sheet .rule{width:14cqw;height:.18cqw;background:#b8923a;margin:2.2cqw 0}
+.sheet .c{font-size:1.7cqw}
+.sheet .nm{font:700 3.2cqw/1.2 Inter,sans-serif;color:#1b365d;margin:.8cqw 0 .4cqw}
+.sheet .id{font-size:1.15cqw;color:#5d6b85}
+.sheet .cur{font:700 2.1cqw/1.2 Inter,sans-serif;color:#1b365d;margin:1.6cqw 0 1cqw}
+.sheet .tx{font-size:1.55cqw;line-height:1.6;max-width:84cqw}
+.sheet .sig{display:flex;justify-content:space-between;width:100%;margin-top:auto;gap:6cqw}
+.sheet .sig div{flex:1;border-top:.12cqw solid #5d6b85;padding-top:.6cqw;font-size:1.2cqw;color:#5d6b85}
+.sheet .sig b{display:block;color:#1b365d;font-size:1.25cqw}
+.sheet .code{width:100%;margin-top:1.6cqw;padding:.7cqw;background:#f2f4f8;border-top:.12cqw solid #b8923a;font-size:1.05cqw;color:#5d6b85}
+.sheet .wm{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;font:800 7cqw/1 Inter,sans-serif;color:rgba(184,146,58,.13);transform:rotate(-18deg)}
+@media(max-width:900px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="chead"><div class="wrap"><h1>Certificado de conclusão</h1><p>Disponível depois de concluir os 5 módulos e ser aprovado na avaliação final. Os dados digitados ficam só neste navegador e não são enviados a lugar nenhum.</p></div></div>
+<div class="band"><div class="wrap cgrid">
+  <div>
+    <ul class="req" id="reqList"></ul>
+    <form class="cform" id="cForm" novalidate>
+      <label for="cNome">Nome completo</label>
+      <input id="cNome" name="cNome" autocomplete="name" maxlength="90">
+      <div class="row2">
+        <div><label for="cUf">OAB/UF</label>
+          <select id="cUf" name="cUf"></select></div>
+        <div><label for="cOab">Nº de inscrição</label><input id="cOab" name="cOab" inputmode="numeric" maxlength="12"></div>
+      </div>
+      <label for="cCpf">CPF</label>
+      <input id="cCpf" name="cCpf" inputmode="numeric" maxlength="14" placeholder="000.000.000-00">
+      <p class="hint">Campos conforme o modelo de certificado do curso.</p>
+      <div class="acts">
+        <button type="button" id="dlCert">Baixar certificado</button>
+        <button type="button" id="copyCert" class="btn-line">Copiar texto</button>
+      </div>
+      <p class="msg" id="cMsg" aria-live="polite"></p>
+    </form>
+  </div>
+  <div class="paper"><div class="sheet" id="sheet" aria-label="Pré-visualização do certificado"></div></div>
+</div></div>
+</section>
+
+</main>
+
+<style>
+.foot{background:var(--deep);color:#a9b7d3;font-size:14px}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;padding-block:26px}
+.foot b{color:#fff;font-weight:600}
+</style>
+<footer class="foot"><div class="wrap">
+  <span><b>Registro de Marca no INPI: Primeiros Passos</b> · curso de formação profissional (PROFNIT/UNIFAP)</span>
+  <span>Versão de dezembro de 2026</span>
+</div></footer>
+
+<script>
+{
+/* ---------- configuração do curso: ajuste aqui ---------- */
+const CONFIG = {
+  cargaHoraria: '',            /* ex.: '4 horas' — vazio omite a frase no certificado */
+  coordenacao: 'Coordenação do curso',
+  instituicao: 'Instituição certificadora',
+  notaMinima: 6                /* acertos exigidos, de 8 */
+};
+const CURSO = "Registro de Marca no INPI: Primeiros Passos";
+/* página inicial de cada módulo no PDF da apostila */
+const APO = "material/apostila-registro-de-marca.pdf";
+const APO_PG = [4, 6, 8, 10, 13];
+
+/* conteúdo dos módulos: h = subtítulo, p = parágrafo, ul/ol = lista, box = quadro, fig = figura, tab = tabela */
+const MODS = [{"t": "O que pode ser marca e quem pode pedir", "d": "Conceito de marca e sistema atributivo; natureza (produto ou serviço, coletiva, certificação); formas de apresentação; legitimidade do requerente (art. 128 da LPI) e procurador.", "obj": ["o que o INPI aceita como marca;", "as três naturezas e as cinco formas de apresentação;", "quem pode pedir o registro e quando é preciso procurador."], "b": [{"t": "h", "x": "1.1 Marca é o que identifica a origem"}, {"t": "p", "x": "Marca é o sinal que identifica a origem de um produto ou serviço e o diferencia de outros, iguais ou parecidos, de origem diferente. Pela Lei nº 9.279/1996 (LPI), pode ser registrado como marca qualquer sinal **visualmente perceptível** que não esteja nas proibições legais (art. 122). Som, cheiro e sabor, portanto, não são registráveis no Brasil."}, {"t": "p", "x": "O registro é o que cria o direito. O Brasil adota o **sistema atributivo**: a propriedade e o uso exclusivo da marca só nascem com o registro concedido pelo INPI (art. 129 da LPI). Por isso, quem usa uma marca há anos sem registrá-la corre o risco de ver um concorrente registrá-la antes. A exceção é o usuário de boa-fé que já usava a marca no país há pelo menos 6 meses antes do depósito alheio, que tem direito de precedência (art. 129, § 1º)."}, {"t": "h", "x": "1.2 Natureza da marca"}, {"t": "tab", "cap": "As três naturezas da marca", "head": ["Natureza", "Para que serve", "Quem pode pedir"], "rows": [["Produto ou serviço", "Distinguir produtos ou serviços de outros de origem diferente", "Quem exerce atividade compatível com os produtos ou serviços"], ["Coletiva", "Indicar que o produto ou serviço vem de membros de uma entidade", "Associação, cooperativa, sindicato e entidades semelhantes, com regulamento de utilização"], ["Certificação", "Atestar que o produto ou serviço segue normas ou padrões técnicos", "Quem não tem interesse comercial direto no que certifica; sempre na classe 42"]], "w": [2200, 3700, 3700], "fonte": "elaborado pelos autores com base no Manual de Marcas (INPI, 2026), item 2.2."}, {"t": "h", "x": "1.3 Formas de apresentação"}, {"t": "p", "x": "A forma de apresentação é como a marca aparece. Ela precisa ser escolhida corretamente no formulário, porque a imagem enviada prevalece sobre o que for declarado."}, {"t": "fig", "f": "d02_formas.png", "cap": "As cinco formas de apresentação e por onde depositar cada uma", "fonte": "elaborado pelos autores com base no Manual de Marcas (INPI, 2026), item 2.3, e na Portaria Normativa INPI/PR nº 106/2026."}, {"t": "box", "k": "atencao", "title": "nem tudo passa pelo formulário inteligente", "x": ["O formulário inteligente do INPI (Portaria Normativa INPI/PR nº 106/2026) atende marcas de produto ou serviço nas formas **nominativa, figurativa e mista**. Marcas tridimensionais, de posição, coletivas e de certificação continuam sendo depositadas pelo e-Marcas tradicional."]}, {"t": "h", "x": "1.4 Quem pode pedir"}, {"t": "p", "x": "Pessoas físicas e jurídicas podem pedir registro, mas precisam exercer, de forma **lícita e efetiva**, atividade compatível com os produtos ou serviços que a marca vai assinalar (art. 128, § 1º, da LPI). No formulário, o requerente declara isso sob as penas da lei. O INPI pode exigir prova a qualquer momento, então guarde o contrato social, o CNPJ ou outro documento que mostre a atividade."}, {"t": "ul", "x": ["**Domiciliado no Brasil:** pode depositar sozinho ou por procurador.", "**Domiciliado no exterior:** precisa de procurador no Brasil com poderes para receber citações judiciais (art. 217 da LPI).", "**Cotitulares:** todos precisam ter cadastro no e-INPI e atividade compatível; os atos são praticados em conjunto ou por procurador único."]}, {"t": "box", "k": "pratica", "title": "a procuração", "x": ["A procuração deve estar em português (ou com tradução), sem necessidade de reconhecimento de firma ou legalização consular. Ela pode ser juntada no depósito ou em até **60 dias** depois do protocolo. Se não for apresentada nesse prazo, o pedido é **arquivado definitivamente** (art. 216, § 2º, da LPI)."]}, {"t": "box", "k": "resumo", "title": "", "x": [["ul", ["Marca é sinal visualmente perceptível que distingue a origem.", "O direito nasce do registro (sistema atributivo).", "Escolha a natureza e a forma certas: a imagem enviada prevalece.", "O requerente precisa ter atividade compatível; procuração em até 60 dias."]]]}]}, {"t": "A marca é registrável? Exame e busca prévia", "d": "Os quatro filtros do exame (licitude, distintividade, veracidade e disponibilidade); proibições do art. 124 da LPI; princípios da especialidade e da territorialidade; busca prévia na base de marcas do INPI.", "obj": ["os quatro filtros que o INPI aplica a todo pedido;", "as proibições mais comuns do art. 124 da LPI;", "como fazer a busca prévia antes de depositar."], "b": [{"t": "h", "x": "2.1 Os quatro filtros"}, {"t": "p", "x": "No exame de mérito, o INPI verifica se o sinal atende a quatro requisitos (Manual de Marcas, itens 5.8 a 5.11). Conhecê-los permite avisar o cliente, antes do depósito, sobre o risco de indeferimento."}, {"t": "fig", "f": "d03_requisitos.png", "cap": "Os quatro filtros do exame de registrabilidade", "fonte": "elaborado pelos autores com base no Manual de Marcas (INPI, 2026), itens 5.8 a 5.11."}, {"t": "h", "x": "2.2 As proibições mais comuns"}, {"t": "tab", "cap": "Proibições do art. 124 da LPI que mais aparecem na prática", "head": ["Inciso", "O que não se registra", "Exemplo"], "rows": [["VI", "Sinal genérico, necessário, comum, vulgar ou simplesmente descritivo do produto ou serviço", "\"SAPATARIA\" para sapatos"], ["VII", "Sinal ou expressão usado apenas como meio de propaganda", "\"O MELHOR PREÇO DA CIDADE\""], ["X", "Sinal que induz a erro quanto à origem, natureza ou qualidade", "\"PURO ALGODÃO\" para tecido sintético"], ["XV e XVI", "Nome civil, assinatura, pseudônimo ou imagem de terceiro, sem autorização", "nome de pessoa famosa sem consentimento"], ["XIX", "Reprodução ou imitação de marca alheia registrada, para produto ou serviço idêntico, semelhante ou afim", "marca igual à de concorrente no mesmo ramo"]], "w": [1300, 5100, 3200], "fonte": "elaborado pelos autores com base no art. 124 da LPI e no Manual de Marcas (INPI, 2026), itens 5.8 a 5.11."}, {"t": "h", "x": "2.3 Especialidade e territorialidade"}, {"t": "p", "x": "A proteção vale **para o ramo de atividade** em que a marca foi registrada (especialidade) e **em todo o Brasil** (territorialidade). Por isso, marcas iguais podem conviver em segmentos sem relação entre si. As exceções são a marca de **alto renome**, protegida em todos os ramos (art. 125), e a marca **notoriamente conhecida** no seu ramo, protegida mesmo sem registro no Brasil (art. 126)."}, {"t": "h", "x": "2.4 A busca prévia"}, {"t": "p", "x": "A busca não é obrigatória, mas é a melhor forma de evitar oposição, indeferimento e gasto inútil. Ela é feita na **pesquisa da base de marcas** do portal do INPI."}, {"t": "box", "k": "pratica", "title": "roteiro de busca em 5 passos", "x": [["ol", ["Pesquise o elemento nominativo pela opção **exata** e, depois, pelo **radical** (encontra variações como \"SOLAR\" para \"SOL\").", "Filtre pela classe dos produtos ou serviços do cliente e pelas classes afins.", "Pesquise também grafias e sons parecidos (por exemplo, com K, Y ou W) e traduções.", "Para marcas com figura, pesquise pela Classificação de Viena dos elementos figurativos.", "Registre o resultado em um parecer para o cliente, com o grau de risco."]]]}, {"t": "box", "k": "atencao", "title": "a busca do formulário inteligente não substitui a sua", "x": ["O formulário inteligente aponta possíveis impedimentos enquanto o pedido é preenchido, mas essas orientações são **apenas informativas**: não impedem o depósito, não afastam exigências e não antecipam a decisão do INPI. O parecer de viabilidade continua sendo trabalho do advogado."]}, {"t": "box", "k": "resumo", "title": "", "x": [["ul", ["Licitude, distintividade, veracidade e disponibilidade.", "Termos descritivos e de propaganda são os indeferimentos mais comuns.", "A proteção vale para o ramo e para todo o país.", "Faça a busca exata, por radical, por classe e por figura."]]]}]}, {"t": "Classe e especificação de produtos e serviços", "d": "Classificação Internacional de Nice (45 classes); um pedido por classe no e-Marcas; especificação com termos pré-aprovados (código 389) ou livre (código 394); exigências por especificação inadequada.", "obj": ["como escolher a classe certa;", "a diferença entre especificação pré-aprovada e livre;", "os erros de especificação que geram exigência."], "b": [{"t": "h", "x": "3.1 Por que a especificação importa"}, {"t": "p", "x": "A especificação é a lista de produtos ou serviços que a marca vai assinalar. É ela que **define o alcance da proteção**. Uma especificação mal feita pode deixar de fora o que o cliente realmente vende ou provocar exigência no exame. E ela **não pode ser ampliada depois do depósito**: só pode ser restringida, por petição."}, {"t": "fig", "f": "d04_especificacao.png", "cap": "Da atividade do cliente à especificação", "fonte": "elaborado pelos autores com base no Manual de Marcas (INPI, 2026), item 3.5.2."}, {"t": "h", "x": "3.2 A Classificação de Nice"}, {"t": "p", "x": "O INPI usa a Classificação Internacional de Produtos e Serviços de Nice, com **45 classes**: da 1 à 34 para produtos e da 35 à 45 para serviços. No e-Marcas, **cada pedido abrange uma única classe**; o peticionamento multiclasse ainda não está disponível nesse sistema (Manual, item 3). Se o cliente atua em mais de uma classe, são necessários pedidos separados, um para cada classe."}, {"t": "h", "x": "3.3 Especificação pré-aprovada ou livre"}, {"t": "tab", "cap": "Os dois tipos de pedido no e-Marcas", "head": ["", "Código 389", "Código 394"], "rows": [["Especificação", "Somente termos pré-aprovados da Classificação de Nice e das listas auxiliares do INPI", "Termos pré-aprovados e também campo de livre preenchimento"], ["Vantagem", "Dispensa a análise da adequação da especificação, o que pode tornar o exame mais rápido", "Permite descrever produtos ou serviços que não estão na lista"], ["Cuidado", "Escolha só termos que correspondam à atividade real", "O texto livre deve seguir a lógica das listas, sob pena de exigência"], ["Naturezas", "Produto ou serviço e coletiva; também certificação, que no 389 tem campo de especificação livre", "Produto ou serviço e coletiva (não serve para certificação)"]], "w": [1700, 3950, 3950], "fonte": "elaborado pelos autores com base no Manual de Marcas (INPI, 2026), item 3.5.2."}, {"t": "box", "k": "pratica", "title": "produto que não aparece na lista", "x": ["Se o produto ou serviço não aparece literalmente na lista, enquadre-o **por analogia** ao item mais parecido. Se ainda houver dúvida sobre a classe, é possível fazer uma consulta paga à Comissão de Classificação do INPI (Manual, item 10.1). Anexos com especificação não são aceitos: tudo deve ir no campo próprio do formulário."]}, {"t": "h", "x": "3.4 Erros que geram exigência"}, {"t": "p", "x": "No exame de mérito, o INPI formula exigência quando a especificação (Manual, item 5.19.1):"}, {"t": "ul", "x": ["é **genérica** (\"produtos diversos\", \"serviços em geral\");", "mistura produtos ou serviços de **classes diferentes**;", "inclui itens **ilícitos** ou de licitude duvidosa;", "contém **indicação geográfica** protegida;", "não combina com a **atividade declarada** pelo requerente."]}, {"t": "p", "x": "A exigência deve ser respondida em **60 dias**; sem resposta, o pedido é arquivado (art. 159 da LPI)."}, {"t": "box", "k": "resumo", "title": "", "x": [["ul", ["A especificação define a proteção e não pode ser ampliada.", "Uma classe por pedido no e-Marcas.", "Código 389: termos pré-aprovados; código 394: especificação livre.", "Nada de termos vagos: descreva o que o cliente realmente oferece."]]]}]}, {"t": "O depósito passo a passo", "d": "Cadastro no e-INPI; emissão e pagamento da GRU; preenchimento do formulário do e-Marcas (imagem, especificação, prioridade, anexos); protocolo e recibo; formulário inteligente (Portaria INPI/PR nº 106/2026) e o que fazer se ele ficar indisponível.", "obj": ["as etapas do depósito pelo e-Marcas tradicional;", "o que muda no formulário inteligente;", "como seguir com o depósito se uma das ferramentas falhar."], "b": [{"t": "fig", "f": "d05_rotas.png", "cap": "As duas portas de entrada do pedido", "fonte": "elaborado pelos autores com base no Manual de Marcas (INPI, 2026), itens 3.3 a 3.5, e na Portaria Normativa INPI/PR nº 106/2026."}, {"t": "h", "x": "4.1 Cadastro no e-INPI"}, {"t": "p", "x": "Todo depósito começa pelo cadastro no **e-INPI**, que gera login e senha para os serviços do Instituto. O advogado se cadastra na modalidade **Advogado/Procurador**; o cliente que deposita por conta própria, como **Cliente**. Cada CPF ou CNPJ só pode ter um cadastro, e em pedidos com cotitulares todos precisam estar cadastrados. Também é possível entrar com a conta **gov.br**."}, {"t": "box", "k": "atencao", "title": "os dados do cadastro vão para o pedido", "x": ["Nome, endereço e natureza jurídica do requerente migram do cadastro para o formulário **no momento em que a GRU é emitida**. Confira tudo antes. A natureza jurídica correta garante o desconto de 50% para pessoa física, MEI, microempresa, empresa de pequeno porte, ICT, entidade sem fins lucrativos e órgão público. Corrigir depois exige petição paga (cód. 348)."]}, {"t": "h", "x": "4.2 A GRU"}, {"t": "ol", "x": ["No portal do INPI, acesse o módulo de emissão da GRU com login e senha.", "Escolha a unidade **Marcas** e o serviço: **389** (especificação pré-aprovada) ou **394** (especificação livre).", "Informe a apresentação e a natureza da marca, confira o valor e gere a guia.", "Pague por boleto, Pix ou cartão de crédito."]}, {"t": "p", "x": "No e-Marcas, a GRU tem de estar **paga até o envio do formulário**. Pedido enviado antes do pagamento é considerado **inexistente**. Se o pagamento for feito no mesmo dia, fora do expediente bancário, anexe o comprovante ao formulário. Cada GRU serve para um único serviço: não reutilize guias."}, {"t": "h", "x": "4.3 O formulário do e-Marcas"}, {"t": "p", "x": "No e-Marcas, informe o \"nosso número\" da GRU paga. Os dados do requerente e do procurador já vêm preenchidos. A sessão dura **30 minutos**, mas o que foi preenchido fica salvo. Os campos principais são:"}, {"t": "ul", "x": ["**Apresentação e natureza** da marca.", "**Elemento nominativo**, com a tradução de palavras estrangeiras. Se houver divergência, vale o que está na imagem.", "**Imagem digital**, obrigatória para marcas figurativas, mistas, tridimensionais e de posição.", "**Especificação** de produtos ou serviços, em uma única classe.", "**Declaração de atividade** compatível (art. 128 da LPI).", "**Prioridade unionista**, se houver depósito anterior no exterior: até 6 meses do primeiro depósito, comprovada em até 4 meses.", "**Classificação de Viena** dos elementos figurativos, até 5 códigos.", "**Anexos** em PDF de até 2 MB, como a procuração."]}, {"t": "fig", "f": "d06_imagem.png", "cap": "Requisitos da imagem digital da marca", "fonte": "elaborado pelos autores com base no Manual de Marcas (INPI, 2026), item 3.5.2."}, {"t": "box", "k": "atencao", "title": "a marca não muda depois do depósito", "x": ["A marca da imagem enviada **não pode ser alterada depois do depósito**, nem mesmo quando o INPI pede uma imagem mais legível. A única correção aceita é a de erro de digitação comprovado da marca nominativa (cód. 378). Imagem colorida equivale a reivindicar as cores."]}, {"t": "h", "x": "4.4 Protocolar e guardar o recibo"}, {"t": "p", "x": "Para enviar, declare a veracidade das informações, clique em **Avançar**, confira a prévia e clique em **Protocolar**. O recibo traz o **número do pedido** (9 dígitos), que é o número para acompanhar o processo, o número do protocolo e a **data e hora**, que passam a ser a data do depósito. Essa data é decisiva: o exame leva em conta quem pediu primeiro."}, {"t": "h", "x": "4.5 O formulário inteligente"}, {"t": "p", "x": "Desde 7 de dezembro de 2026, o INPI oferece o **formulário inteligente** (Portaria Normativa INPI/PR nº 106/2026), que orienta o preenchimento em tempo real e aponta possíveis problemas de forma e de registrabilidade. Três pontos mudam a rotina:"}, {"t": "ul", "x": ["As orientações são **apenas informativas**: não impedem o depósito, não afastam exigências e não antecipam a decisão do INPI.", "A **GRU é emitida depois do envio**, com o recibo. O pagamento deve ser feito até o vencimento indicado na guia (se cair em dia não útil, vale o dia útil seguinte).", "Sem pagamento no prazo, o pedido é **inexistente** (art. 157 da LPI). Com o pagamento em dia, a data do depósito é a do envio."]}, {"t": "box", "k": "pratica", "title": "se uma das ferramentas ficar fora do ar", "x": [["ol", ["Pela Portaria nº 106/2026, as regras dos demais formulários e serviços de marcas continuam as mesmas. Se o formulário inteligente estiver instável, faça o depósito pelo **e-Marcas tradicional** (cód. 389 ou 394), seguindo os passos 4.1 a 4.4.", "Se for o e-Marcas que estiver fora do ar, guarde registros da falha (prints com data e hora) e consulte os avisos do portal do INPI antes de tentar de novo.", "O depósito não tem prazo, mas a **data** importa. Se houver risco de alguém depositar antes ou um prazo de prioridade unionista correndo, não deixe para o último dia.", "Se a indisponibilidade impedir um ato com **prazo legal** (como resposta a exigência), é possível pedir **devolução de prazo** por justa causa (art. 221 da LPI)."]]]}, {"t": "box", "k": "resumo", "title": "", "x": [["ul", ["Cadastro no e-INPI conferido antes da GRU.", "e-Marcas: GRU paga antes do envio; formulário inteligente: GRU depois, paga até o vencimento.", "A imagem da marca não muda depois do depósito.", "O número do pedido e a data do recibo são o que importa."]]]}]}, {"t": "Depois do depósito: do exame à concessão", "d": "Acompanhamento pela RPI; exame formal e exigência em 5 dias (código 338); publicação e oposição em 60 dias; manifestação; exame de mérito e despachos; recurso; concessão e certificado digital.", "obj": ["como acompanhar o pedido pela RPI;", "os prazos de cada etapa até a concessão;", "o que fazer diante de exigência, oposição ou indeferimento."], "b": [{"t": "fig", "f": "d01_caminho.png", "cap": "O caminho do pedido, do cadastro à concessão", "fonte": "elaborado pelos autores com base no Manual de Marcas (INPI, 2026), itens 3.9, 5.2 e 5.19."}, {"t": "h", "x": "5.1 Acompanhar pela RPI"}, {"t": "p", "x": "O meio oficial de comunicação do INPI é a **Revista da Propriedade Industrial (RPI)**, publicada toda **terça-feira**. Os prazos começam a contar no **primeiro dia útil após a publicação** e correm em **dias contínuos**. Procure o processo pelo número do pedido ou pelo nome do requerente no PDF da revista. Perder uma publicação pode significar perder o pedido."}, {"t": "h", "x": "5.2 Exame formal"}, {"t": "p", "x": "Logo após o depósito, o INPI confere o pagamento e os dados formais. Se houver exigência formal, o requerente tem **apenas 5 dias contínuos** para cumpri-la, pela petição de cumprimento de exigência formal (**cód. 338**). Se não cumprir, o pedido é considerado **inexistente**."}, {"t": "h", "x": "5.3 Publicação e oposição"}, {"t": "p", "x": "Superado o exame formal, o pedido é **publicado na RPI**. A partir daí, terceiros têm **60 dias** para apresentar oposição. Havendo oposição, o requerente é notificado e pode se manifestar em **60 dias** (cód. 339). A manifestação é opcional, mas deixar de responder é abrir mão da defesa."}, {"t": "box", "k": "pratica", "title": "use a publicação a favor do cliente", "x": ["Acompanhe também os pedidos de **terceiros** publicados na RPI. Se aparecer um pedido parecido com a marca do cliente, o prazo de 60 dias para oposição é a oportunidade mais barata de impedir o registro."]}, {"t": "h", "x": "5.4 Exame de mérito"}, {"t": "p", "x": "Passados os prazos de oposição e manifestação, o pedido aguarda o exame de mérito, em que o INPI aplica os quatro filtros do Módulo 2. O resultado é um destes despachos:"}, {"t": "fig", "f": "d07_despachos.png", "cap": "Os despachos possíveis no exame de mérito", "fonte": "elaborado pelos autores com base no Manual de Marcas (INPI, 2026), item 5.19."}, {"t": "p", "x": "Do indeferimento e do deferimento parcial cabe **recurso em 60 dias** da publicação. A exigência de mérito também tem prazo de **60 dias**; respondida, ainda que não cumprida, o exame segue (art. 159 da LPI)."}, {"t": "h", "x": "5.5 Concessão"}, {"t": "p", "x": "Deferido o pedido, o registro é **concedido** e passa a valer por **10 anos**, contados da publicação da concessão na RPI. O certificado é **digital** e fica disponível no portal do INPI para o titular e o procurador. A partir daí começa o pós-registro: prorrogação, defesa contra caducidade e nulidade, transferência e gestão do cadastro, temas do curso **Advocacia Estratégica no Pós-Registro de Marcas**."}, {"t": "tab", "cap": "Prazos do depósito à concessão", "head": ["Etapa", "Prazo", "Consequência se perder"], "rows": [["Procuração", "60 dias do protocolo", "Pedido arquivado definitivamente"], ["Exigência formal (cód. 338)", "5 dias contínuos", "Pedido inexistente"], ["Oposição de terceiros", "60 dias da publicação", "Perde-se a oposição (resta o PAN)"], ["Manifestação à oposição (cód. 339)", "60 dias", "Oposição examinada sem a defesa"], ["Exigência de mérito", "60 dias", "Pedido arquivado"], ["Recurso contra indeferimento", "60 dias", "Decisão se torna definitiva"]], "w": [3600, 2600, 3400], "fonte": "elaborado pelos autores com base na LPI e no Manual de Marcas (INPI, 2026)."}, {"t": "box", "k": "resumo", "title": "", "x": [["ul", ["Acompanhe a RPI toda terça-feira.", "Exigência formal: 5 dias; demais prazos: 60 dias.", "Oposição de terceiros em 60 dias da publicação.", "Concessão: registro por 10 anos e certificado digital."]]]}]}];
+
+/* a alternativa correta é sempre a primeira; a ordem é embaralhada na tela */
+const QS = [{"m": 1, "q": "Um cliente quer registrar a forma de uma garrafa como marca tridimensional e pede que o depósito seja feito pelo formulário inteligente do INPI. Qual é a orientação correta?", "o": ["O depósito deve ser feito pelo e-Marcas tradicional, porque o formulário inteligente atende apenas marcas nominativas, figurativas e mistas.", "O formulário inteligente pode ser usado normalmente, pois atende todas as formas de apresentação.", "Marcas tridimensionais não podem ser registradas no Brasil.", "O depósito deve ser feito por e-mail ao INPI, com a imagem anexada."], "e": "A Portaria nº 106/2026 destina o formulário inteligente a marcas de produto ou serviço nominativas, figurativas e mistas. Tridimensional e de posição seguem pelo e-Marcas."}, {"m": 1, "q": "Uma empresa de contabilidade quer registrar uma marca para \"vestuário\" sem ter qualquer atividade nesse ramo. Qual é o risco principal?", "o": ["O pedido pode sofrer exigência ou indeferimento, porque o requerente deve exercer atividade compatível com os produtos ou serviços (art. 128, § 1º, da LPI).", "Nenhum, porque basta pagar a GRU para obter o registro em qualquer classe.", "O pedido será automaticamente convertido em marca coletiva.", "O INPI apenas cobrará uma taxa adicional pela diferença de atividade."], "e": "O requerente declara, sob as penas da lei, exercer atividade compatível com o que a marca assinala, e o INPI pode exigir prova dessa atividade."}, {"m": 2, "q": "Um cliente quer registrar \"SUPER MACIO\" para papel higiênico. Qual é a avaliação mais adequada antes do depósito?", "o": ["Há alto risco de indeferimento, porque a expressão descreve uma qualidade do produto e não tem distintividade (art. 124, VI, da LPI).", "O registro é certo, porque a expressão é original.", "O único risco é a existência de marca igual em outro país.", "O risco só existe se a marca for depositada na forma mista."], "e": "Termos descritivos ou de qualidade do próprio produto não cumprem o requisito da distintividade e costumam ser indeferidos."}, {"m": 3, "q": "O cliente vende roupas (classe 25) e presta serviços de loja on-line de roupas (classe 35). Como fazer o depósito pelo e-Marcas?", "o": ["Fazer dois pedidos, um para cada classe, porque no e-Marcas cada pedido abrange uma única classe.", "Fazer um único pedido com as duas classes no mesmo formulário.", "Fazer um pedido só na classe 35, que abrange automaticamente os produtos vendidos.", "Anexar um PDF com a lista de produtos e serviços das duas classes."], "e": "O e-Marcas aceita uma classe por pedido; o peticionamento multiclasse ainda não está disponível nesse sistema, e especificação em anexo não é aceita."}, {"m": 3, "q": "O produto do cliente não aparece na lista de termos pré-aprovados. Qual código de pedido permite descrevê-lo com texto próprio?", "o": ["Código 394, pedido com especificação de livre preenchimento.", "Código 389, pedido com especificação pré-aprovada.", "Código 338, cumprimento de exigência formal.", "Código 348, alteração de nome ou endereço."], "e": "O código 394 traz um campo de especificação livre, além dos termos pré-aprovados. O 389 aceita apenas os termos da lista."}, {"m": 4, "q": "Pelo e-Marcas tradicional, o advogado enviou o formulário na segunda-feira e só pagou a GRU na terça-feira. O que acontece com o pedido?", "o": ["O pedido é considerado inexistente, porque no e-Marcas a GRU deve estar paga até o envio do formulário.", "Nada, porque o pagamento foi feito dentro da mesma semana.", "O pedido segue, mas com data de depósito na terça-feira.", "O INPI devolve automaticamente o valor e arquiva o pedido sem publicação."], "e": "No e-Marcas o pagamento deve ocorrer até o envio. Pagar depois torna o pedido inexistente. Já no formulário inteligente a GRU vem depois do envio e deve ser paga até o vencimento."}, {"m": 4, "q": "No dia em que o advogado vai depositar a marca do cliente, o formulário inteligente está instável. O que fazer?", "o": ["Depositar pelo e-Marcas tradicional (código 389 ou 394), que continua disponível com as regras de sempre.", "Aguardar o restabelecimento do formulário inteligente, porque ele é o único canal válido desde dezembro de 2026.", "Pedir devolução de prazo, porque o depósito tem prazo legal de 5 dias.", "Protocolar o pedido em papel em uma unidade do INPI."], "e": "A Portaria nº 106/2026 vale só para o novo formulário; os demais formulários e serviços seguem as normas atuais. O e-Marcas tradicional é a alternativa imediata."}, {"m": 5, "q": "Foi publicada na RPI uma exigência formal no pedido do cliente. Qual é o prazo e qual a consequência de não cumpri-la?", "o": ["5 dias contínuos, pela petição de código 338; sem cumprimento, o pedido é considerado inexistente.", "60 dias, pela petição de código 339; sem cumprimento, o pedido é arquivado.", "30 dias úteis; sem cumprimento, o pedido é indeferido.", "Não há prazo, porque a exigência formal é apenas uma recomendação."], "e": "A exigência formal tem prazo curto: 5 dias contínuos a partir do primeiro dia útil após a publicação. Os 60 dias valem para oposição, manifestação, exigência de mérito e recurso."}];
+
+const N = MODS.length, NQ = QS.length;
+const UFS = 'AC AL AM AP BA CE DF ES GO MA MG MS MT PA PB PE PI PR RJ RN RO RR RS SC SE SP TO'.split(' ');
+const KEY = 'curso-registro-de-marca-v1';
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = s => esc(s).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/\*([^*]+)\*/g, '<em>$1</em>');
+document.querySelectorAll('.nmin').forEach(e => e.textContent = CONFIG.notaMinima);
+
+let st = {done:[], best:null};
+try { const raw = localStorage.getItem(KEY); if (raw) st = Object.assign(st, JSON.parse(raw)); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
+const isDone = n => st.done.includes(n);
+const passed = () => st.best !== null && st.best >= CONFIG.notaMinima;
+const ALL = MODS.map((_, i) => i + 1);
+
+/* ---------- progresso ---------- */
+function paintProgress() {
+  const k = st.done.length;
+  $('progBar').style.width = (k / N * 100) + '%';
+  $('progTxt').textContent = k + ' de ' + N + ' módulos';
+  const next = ALL.find(n => !isDone(n));
+  const cta = $('ctaStart');
+  if (k === 0) { cta.href = '#modulo-1'; cta.textContent = 'Começar pelo Módulo 1'; }
+  else if (next) { cta.href = '#modulo-' + next; cta.textContent = 'Continuar no Módulo ' + next; }
+  else { cta.href = passed() ? '#certificado' : '#avaliacao'; cta.textContent = passed() ? 'Emitir certificado' : 'Fazer a avaliação final'; }
+}
+
+/* ---------- grade de módulos ---------- */
+function paintGrid() {
+  $('modGrid').innerHTML = MODS.map((m, i) => {
+    const n = i + 1;
+    return `<a class="card" href="#modulo-${n}"><span class="n">Módulo ${n}</span><h3>${esc(m.t)}</h3><p>${esc(m.d)}</p>
+      <span class="st">${isDone(n) ? '<span class="done">Concluído</span>' : '<span class="muted">A estudar</span>'}</span></a>`;
+  }).join('');
+}
+
+/* ---------- conteúdo ---------- */
+let figN = 0, tabN = 0;
+const LBL = {atencao:'ATENÇÃO', pratica:'NA PRÁTICA', resumo:'EM RESUMO', objetivo:'NESTE MÓDULO VOCÊ VAI APRENDER'};
+function items(x) {
+  return x.map(it => typeof it === 'string' ? `<p>${fmt(it)}</p>`
+    : `<${it[0]}>${it[1].map(li => `<li>${fmt(li)}</li>`).join('')}</${it[0]}>`).join('');
+}
+function block(b) {
+  if (b.t === 'h') return `<h2>${esc(b.x)}</h2>`;
+  if (b.t === 'p') return `<p>${fmt(b.x)}</p>`;
+  if (b.t === 'ul' || b.t === 'ol') return `<${b.t}>${b.x.map(li => `<li>${fmt(li)}</li>`).join('')}</${b.t}>`;
+  if (b.t === 'box') return `<div class="bx ${b.k}"><div class="lb">${LBL[b.k]}${b.title ? ' · ' + esc(b.title).toUpperCase() : ''}</div>${items(b.x)}</div>`;
+  if (b.t === 'fig') { figN++; return `<figure><img src="fig/${b.f}" alt="${esc(b.cap)}" loading="lazy"><figcaption><b>Figura ${figN} – </b>${esc(b.cap)}. Fonte: ${esc(b.fonte)}</figcaption></figure>`; }
+  if (b.t === 'tab') { tabN++; return `<div class="tw"><table><caption>Quadro ${tabN} – ${esc(b.cap)}</caption><thead><tr>${b.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${b.rows.map(r => `<tr>${r.map(c => `<td>${fmt(c)}</td>`).join('')}</tr>`).join('')}</tbody></table><p class="src">Fonte: ${esc(b.fonte)}</p></div>`; }
+  return '';
+}
+let cur = 1;
+function openModule(n) {
+  cur = n;
+  const m = MODS[n - 1];
+  figN = MODS.slice(0, n - 1).reduce((a, x) => a + x.b.filter(b => b.t === 'fig').length, 0);
+  tabN = MODS.slice(0, n - 1).reduce((a, x) => a + x.b.filter(b => b.t === 'tab').length, 0);
+  $('mNum').textContent = 'Módulo ' + n + ' de ' + N;
+  $('mTitle').textContent = m.t;
+  $('mEmenta').textContent = m.d;
+  $('mApo').href = APO + '#page=' + APO_PG[n - 1];
+  $('mApo').textContent = 'Ler o Módulo ' + n + ' na apostila (p. ' + APO_PG[n - 1] + ') ›';
+  $('art').innerHTML = block({t:'box', k:'objetivo', title:'', x:[['ul', m.obj]]}) + m.b.map(block).join('');
+  const prev = n > 1 ? `<a class="btn btn-line" href="#modulo-${n - 1}">‹ Módulo ${n - 1}</a>` : '';
+  const next = n < N ? `<a class="btn btn-line" href="#modulo-${n + 1}">Módulo ${n + 1} ›</a>` : `<a class="btn btn-line" href="#avaliacao">Avaliação final ›</a>`;
+  $('pager').innerHTML = prev + next;
+  paintDone();
+}
+function paintDone() {
+  const d = isDone(cur), b = $('doneBtn');
+  b.setAttribute('aria-pressed', d ? 'true' : 'false');
+  b.textContent = d ? 'Módulo concluído ✓' : 'Marcar módulo como concluído';
+}
+$('doneBtn').addEventListener('click', () => {
+  st.done = isDone(cur) ? st.done.filter(x => x !== cur) : [...st.done, cur].sort((a, b) => a - b);
+  save(); paintDone(); paintProgress(); paintGrid();
+});
+
+/* ---------- avaliação ---------- */
+let order = [];
+function shuffle(a) { const r = a.slice(); for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; }
+function buildQuiz() {
+  order = QS.map(q => shuffle(q.o.map((_, i) => i)));
+  $('qForm').innerHTML = QS.map((q, qi) => `<div class="q" id="q${qi}"><fieldset><legend><span>${qi + 1}.</span>${esc(q.q)}</legend>
+    ${order[qi].map(oi => `<label><input type="radio" name="r${qi}" id="r${qi}_${oi}" value="${oi}"><span>${esc(q.o[oi])}</span></label>`).join('')}
+    </fieldset><div class="fb" id="fb${qi}" hidden></div></div>`).join('');
+  $('res').hidden = true; $('redoQ').hidden = true; $('sendQ').hidden = false; $('miss').hidden = true;
+}
+$('qForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const ans = QS.map((_, qi) => { const c = document.querySelector(`input[name=r${qi}]:checked`); return c ? +c.value : null; });
+  const blank = ans.map((a, i) => a === null ? i + 1 : 0).filter(Boolean);
+  if (blank.length) { $('miss').hidden = false; $('miss').textContent = 'Responda a todas as questões. Faltam: ' + blank.join(', ') + '.'; $('q' + (blank[0] - 1)).scrollIntoView({behavior:'smooth', block:'center'}); return; }
+  $('miss').hidden = true;
+  let score = 0;
+  QS.forEach((q, qi) => {
+    const ok = ans[qi] === 0; if (ok) score++;
+    document.querySelectorAll(`#q${qi} label`).forEach(l => { const v = +l.querySelector('input').value; l.classList.toggle('right', v === 0); l.classList.toggle('wrong', v === ans[qi] && !ok); l.querySelector('input').disabled = true; });
+    const fb = $('fb' + qi); fb.hidden = false;
+    fb.innerHTML = (ok ? '<b class="ok">Correto.</b> ' : '<b class="no">Incorreto.</b> ') + esc(q.e) + ` <a href="#modulo-${q.m}">Revisar o Módulo ${q.m}</a>`;
+  });
+  st.best = Math.max(st.best ?? 0, score); save();
+  const ok = score >= CONFIG.notaMinima;
+  $('res').hidden = false;
+  $('res').innerHTML = `<span class="big">${score}/${NQ}</span><div><p><b>${ok ? 'Aprovado(a).' : 'Ainda não foi desta vez.'}</b> ${ok ? 'Você atingiu a nota mínima.' : 'A aprovação exige ' + CONFIG.notaMinima + ' acertos; revise os módulos indicados e refaça.'}</p>
+    <p class="muted">Melhor resultado registrado neste navegador: ${st.best}/${NQ}.</p>${ok ? '<p style="margin-top:10px"><a class="btn btn-gold" href="#certificado">Ir para o certificado</a></p>' : ''}</div>`;
+  $('sendQ').hidden = true; $('redoQ').hidden = false;
+  $('res').scrollIntoView({behavior:'smooth', block:'start'});
+  paintProgress();
+});
+$('redoQ').addEventListener('click', () => { buildQuiz(); $('qForm').scrollIntoView({behavior:'smooth'}); });
+
+/* ---------- certificado ---------- */
+$('cUf').innerHTML = UFS.map(u => `<option ${u === 'AP' ? 'selected' : ''}>${u}</option>`).join('');
+const MESES = ['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+const hoje = () => { const d = new Date(); return d.getDate() + ' de ' + MESES[d.getMonth()] + ' de ' + d.getFullYear(); };
+const pct = () => st.best === null ? '—' : Math.round(st.best / NQ * 100) + '%';
+function code(s) { let h = 2166136261; for (const c of s) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } const x = (h >>> 0).toString(36).toUpperCase().padStart(7, '0'); return 'RMI-' + x.slice(0, 4) + '-' + x.slice(4); }
+function maskCpf(v) { const d = v.replace(/\D/g, '').slice(0, 11); return d.replace(/(\d{3})(\d)/, '$1.$2').replace(/(\d{3})(\d)/, '$1.$2').replace(/(\d{3})(\d{1,2})$/, '$1-$2'); }
+function data() { return {nome: $('cNome').value.trim(), uf: $('cUf').value, oab: $('cOab').value.trim(), cpf: $('cCpf').value.trim()}; }
+function certText(d) {
+  const ch = CONFIG.cargaHoraria ? `com carga horária total de ${CONFIG.cargaHoraria}, ` : '';
+  return `${ch}concluído em ${hoje()}, abrangendo o planejamento, o depósito e o acompanhamento de pedidos de registro de marca no INPI, fundamentados no Manual de Marcas e na Lei da Propriedade Industrial (Lei nº 9.279/1996).`;
+}
+function idLine(d) {
+  const parts = [];
+  if (d.oab) parts.push(`inscrito(a) na OAB/${d.uf} sob o nº ${d.oab}`);
+  if (d.cpf) parts.push(`CPF nº ${d.cpf}`);
+  return (parts.length ? parts.join(' e ') + ', ' : '') + 'concluiu com êxito o curso';
+}
+function eligible() { return st.done.length === N && passed(); }
+function paintCert() {
+  const d = data(), ok = eligible();
+  $('reqList').innerHTML = [
+    [st.done.length === N, `Módulos concluídos: ${st.done.length} de ${N}`],
+    [passed(), `Avaliação final: ${st.best === null ? 'não realizada' : 'melhor nota ' + st.best + '/' + NQ} (mínimo ${CONFIG.notaMinima})`],
+    [!!d.nome, 'Nome completo preenchido']
+  ].map(([k, t]) => `<li class="${k ? 'ok' : ''}">${esc(t)}</li>`).join('');
+  $('dlCert').disabled = !(ok && d.nome);
+  $('sheet').innerHTML = `<div class="in"><div class="in2">
+    <div class="k">FORMAÇÃO JURÍDICA • PROPRIEDADE INDUSTRIAL</div>
+    <div class="t">CERTIFICADO DE CONCLUSÃO</div>
+    <div class="s">Conferido ao concluir integralmente os módulos e a avaliação final de aproveitamento</div>
+    <div class="rule"></div>
+    <div class="c">Certificamos que</div>
+    <div class="nm">${esc(d.nome || 'Nome completo do(a) aluno(a)')}</div>
+    <div class="id">${esc(idLine(d))}</div>
+    <div class="cur">${esc(CURSO)}</div>
+    <div class="tx">${esc(certText(d))}</div>
+    <div class="sig"><div><b>${esc(CONFIG.coordenacao)}</b>Coordenação Acadêmica — Propriedade Industrial</div><div><b>${esc(CONFIG.instituicao)}</b>Emissão e Registro de Certificação</div></div>
+    <div class="code">Código de controle: ${esc(code(d.nome + d.oab + st.best))} • Avaliação final: ${pct()} • Módulos: ${st.done.length} de ${N}</div>
+  </div></div>${ok ? '' : '<div class="wm">PRÉ-VISUALIZAÇÃO</div>'}`;
+}
+['cNome','cUf','cOab'].forEach(id => $(id).addEventListener('input', paintCert));
+$('cCpf').addEventListener('input', e => { e.target.value = maskCpf(e.target.value); paintCert(); });
+function certHtml(d) {
+  const rows = MODS.map((m, i) => `<tr><td>Módulo ${i + 1}</td><td><b>${esc(m.t)}</b></td><td>${esc(m.d)}</td></tr>`).join('');
+  return `<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>Certificado - ${esc(d.nome)}</title><style>
+@page{size:A4 landscape;margin:0}body{margin:0;font-family:Inter,Arial,sans-serif;color:#1b2a44}
+.pg{width:297mm;height:210mm;padding:9mm;box-sizing:border-box;page-break-after:always}
+.b1{height:100%;border:2mm solid #1b365d;padding:2.5mm;box-sizing:border-box}.b2{height:100%;border:.5mm solid #b8923a;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;text-align:center;padding:12mm 18mm 8mm}
+.k{font-size:9pt;font-weight:700;color:#b8923a;letter-spacing:.06em}.t{font-size:30pt;font-weight:700;color:#1b365d;margin:3mm 0 2mm}.s{font-size:11pt;color:#5d6b85}
+.rule{width:50mm;height:.6mm;background:#b8923a;margin:8mm 0}.c{font-size:12pt}.nm{font-size:22pt;font-weight:700;color:#1b365d;margin:3mm 0 1.5mm}.id{font-size:9pt;color:#5d6b85}
+.cur{font-size:15pt;font-weight:700;color:#1b365d;margin:6mm 0 3mm}.tx{font-size:11pt;line-height:1.6;max-width:230mm}
+.sig{display:flex;gap:25mm;width:100%;margin-top:auto}.sig div{flex:1;border-top:.4mm solid #5d6b85;padding-top:2mm;font-size:8.5pt;color:#5d6b85}.sig b{display:block;color:#1b365d;font-size:9pt}
+.code{width:100%;margin-top:6mm;padding:2.5mm;background:#f2f4f8;border-top:.4mm solid #b8923a;font-size:8pt;color:#5d6b85}
+h2{font-size:13pt;color:#1b365d;margin:0 0 2mm}.sub{font-size:9pt;color:#5d6b85;margin:0 0 4mm}
+table{border-collapse:collapse;width:100%;font-size:8.6pt}th{background:#1b365d;color:#fff;text-align:left;padding:2mm}td{border-bottom:.3mm solid #dcd8cc;padding:2mm;vertical-align:top}td:first-child{white-space:nowrap;color:#b8923a;font-weight:700}
+.ft{display:flex;justify-content:space-between;margin-top:5mm;font-size:9pt}
+.pg2{padding:14mm 16mm}</style></head><body>
+<div class="pg"><div class="b1"><div class="b2">${$('sheet').querySelector('.in2').innerHTML}</div></div></div>
+<div class="pg pg2"><h2>CONTEÚDO PROGRAMÁTICO E APROVEITAMENTO</h2>
+<p class="sub">Curso: ${esc(CURSO)} • Base normativa: Manual de Marcas do INPI, LPI (Lei nº 9.279/1996) e Portaria Normativa INPI/PR nº 106/2026</p>
+<table><thead><tr><th>Módulo</th><th>Título do módulo</th><th>Ementa e tópicos abordados</th></tr></thead><tbody>${rows}</tbody></table>
+<div class="ft"><span>Avaliação final: <b>${pct()}</b></span><span>Módulos concluídos: <b>${N} de ${N}</b></span><span>Local e data de emissão: <b>${esc(hoje())}</b></span></div></div>
+<script>window.onload=()=>setTimeout(()=>window.print(),300)<\/script></body></html>`;
+}
+let dl = null;
+{ const p = window.claude?.use?.('downloads'); if (p && p.then) p.then(x => { dl = x; }).catch(() => {}); }
+document.querySelectorAll('[data-apostila]').forEach(a => a.addEventListener('click', async e => {
+  if (!dl) return;
+  e.preventDefault();
+  try { const b = await (await fetch(a.getAttribute('href'))).blob(); await dl.save({filename: 'Apostila - Registro de Marca no INPI.pdf', data: b}); }
+  catch (err) { window.open(a.href, '_blank', 'noopener'); }
+}));
+$('dlCert').addEventListener('click', async () => {
+  const d = data();
+  if (!eligible() || !d.nome) return;
+  const html = certHtml(d);
+  const name = 'Certificado - ' + d.nome.replace(/[^\p{L}\p{N} ]/gu, '').trim() + '.html';
+  try {
+    if (dl) { await dl.save({filename: name, data: new Blob([html], {type: 'text/html'})}); $('cMsg').textContent = 'Certificado salvo. Abra o arquivo no navegador e imprima em PDF (A4 paisagem).'; return; }
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([html], {type: 'text/html'})); a.download = name; a.click();
+    $('cMsg').textContent = 'Se o download não começar, use "Copiar texto".';
+  } catch (e) { $('cMsg').textContent = 'O download foi recusado. Use "Copiar texto" ou tente novamente.'; }
+});
+$('copyCert').addEventListener('click', async () => {
+  const d = data();
+  const t = `CERTIFICADO DE CONCLUSÃO\nCertificamos que ${d.nome || '(nome)'}, ${idLine(d)} ${CURSO}, ${certText(d)}`;
+  try { await navigator.clipboard.writeText(t); $('cMsg').textContent = 'Texto copiado.'; } catch (e) { $('cMsg').textContent = 'Não foi possível copiar neste navegador.'; }
+});
+
+/* ---------- rotas ---------- */
+function route() {
+  const h = (location.hash || '#inicio').slice(1);
+  let view = 'inicio', nav = 'inicio';
+  const mm = h.match(/^modulo-(\d+)$/);
+  if (mm && +mm[1] >= 1 && +mm[1] <= N) { view = 'modulo'; nav = 'modulos'; openModule(+mm[1]); }
+  else if (h === 'avaliacao') { view = 'avaliacao'; nav = 'avaliacao'; if (!$('qForm').children.length) buildQuiz(); }
+  else if (h === 'certificado') { view = 'certificado'; nav = 'certificado'; paintCert(); }
+  else if (h === 'modulos') { nav = 'modulos'; }
+  else if (h === 'apostila') { nav = 'apostila'; }
+  document.querySelectorAll('[data-view]').forEach(s => s.hidden = s.dataset.view !== view);
+  document.querySelectorAll('[data-nav]').forEach(a => { if (a.dataset.nav === nav) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  if (h === 'modulos' || h === 'apostila') $(h).scrollIntoView(); else window.scrollTo(0, 0);
+}
+addEventListener('hashchange', route);
+paintGrid(); paintProgress(); route();
+}
+</script>
+</body>
+</html>
